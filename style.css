@@ -1,225 +1,284 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 html{
-    scroll-behavior:smooth;
+    scroll-behavior: smooth;
 }
 
 body{
-    font-family:'Poppins',sans-serif;
-    color:white;
-    overflow-x:hidden;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    overflow-x: hidden;
 
-    background:linear-gradient(
+    background: linear-gradient(
         135deg,
         #081229 0%,
         #18243f 45%,
         #5b21b6 100%
     );
 
-    background-attachment:fixed;
+    background-attachment: fixed;
 }
 
 /* NAVBAR */
 
 .navbar{
-    background:rgba(10,15,35,0.75) !important;
-    backdrop-filter:blur(12px);
+    background: rgba(10,15,35,0.8) !important;
+    backdrop-filter: blur(12px);
 }
 
 .navbar-brand{
-    color:white !important;
-    font-weight:700;
-    font-size:1.4rem;
+    font-weight: 700;
+    font-size: 1.4rem;
 }
 
 .nav-link{
-    color:#e2e8f0 !important;
-    margin-left:15px;
-    transition:0.3s;
+    color: #e2e8f0 !important;
+    margin-left: 15px;
+    transition: 0.3s;
 }
 
 .nav-link:hover{
-    color:#c4b5fd !important;
+    color: #c4b5fd !important;
 }
 
-/* ALL SECTIONS */
+/* SECTIONS */
 
 section{
-    background:transparent;
-    padding:90px 0;
+    padding: 90px 0;
 }
 
 section h2{
-    text-align:center;
-    margin-bottom:50px;
-    font-weight:700;
-    font-size:2.3rem;
-    color:white;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.3rem;
+    font-weight: 700;
 }
 
 /* HOME */
 
 #home{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
 }
 
 .profile-img{
-    width:280px;
-    height:280px;
-    object-fit:cover;
-    border-radius:50%;
-    border:5px solid rgba(255,255,255,0.15);
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid rgba(255,255,255,0.15);
 
     box-shadow:
-    0 0 30px rgba(124,58,237,0.4),
-    0 15px 40px rgba(0,0,0,0.35);
+        0 0 30px rgba(124,58,237,0.4),
+        0 15px 40px rgba(0,0,0,0.35);
 }
 
 #home h1{
-    font-size:3.5rem;
-    font-weight:700;
-    margin-bottom:15px;
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
 }
 
 #home p{
-    color:#e2e8f0;
-    font-size:1.1rem;
-    margin-bottom:25px;
+    color: #e2e8f0;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
 }
 
 /* BUTTONS */
 
 .btn-primary{
-    background:#8b5cf6;
-    border:none;
-    padding:12px 25px;
-    font-weight:600;
+    background: #8b5cf6;
+    border: none;
+    padding: 12px 25px;
+    font-weight: 600;
 }
 
 .btn-primary:hover{
-    background:#7c3aed;
+    background: #7c3aed;
 }
 
 .btn-outline-dark{
-    border:2px solid white;
-    color:white;
-    padding:12px 25px;
-    font-weight:600;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 25px;
+    font-weight: 600;
 }
 
 .btn-outline-dark:hover{
-    background:white;
-    color:#5b21b6;
+    background: white;
+    color: #5b21b6;
 }
 
-/* GLASS CARDS */
+/* CARDS */
 
 .card{
-    background:rgba(255,255,255,0.08) !important;
-    backdrop-filter:blur(14px);
+    background: rgba(255,255,255,0.08) !important;
+    backdrop-filter: blur(14px);
 
-    border:1px solid rgba(255,255,255,0.12) !important;
+    border: 1px solid rgba(255,255,255,0.12) !important;
 
-    color:white !important;
+    color: white !important;
 
-    border-radius:20px;
+    border-radius: 20px;
 
-    transition:0.3s;
+    transition: 0.3s;
 }
 
 .card:hover{
-    transform:translateY(-8px);
+    transform: translateY(-8px);
 
     box-shadow:
-    0 10px 25px rgba(124,58,237,0.25);
+        0 10px 25px rgba(124,58,237,0.25);
 }
-
-/* SKILLS */
 
 #skills .card{
-    padding:20px;
-    text-align:center;
+    padding: 20px;
+    text-align: center;
 }
 
-/* PROJECTS */
-
 #projects .card{
-    height:100%;
+    height: 100%;
 }
 
 /* CONTACT */
 
 .contact-card{
-    max-width:700px;
-    margin:auto;
+    max-width: 700px;
+    margin: auto;
 
-    background:rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.08);
 
-    backdrop-filter:blur(15px);
+    backdrop-filter: blur(15px);
 
-    border:1px solid rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.12);
 
-    border-radius:20px;
+    border-radius: 20px;
 
-    padding:35px;
+    padding: 35px;
 }
 
 .contact-card p{
-    margin:15px 0;
-    font-size:1.05rem;
-    color:#e2e8f0;
+    margin: 15px 0;
+    font-size: 1.05rem;
+    color: #e2e8f0;
 }
 
 .contact-card a{
-    color:#c4b5fd;
-    text-decoration:none;
+    color: #c4b5fd;
+    text-decoration: none;
 }
 
 .contact-card a:hover{
-    color:white;
+    color: white;
 }
 
 /* FOOTER */
 
 footer{
-    background:rgba(0,0,0,0.25);
-    backdrop-filter:blur(10px);
+    background: rgba(0,0,0,0.25);
+    backdrop-filter: blur(10px);
 
-    color:#cbd5e1;
+    color: #cbd5e1;
 
-    text-align:center;
+    text-align: center;
 
-    padding:20px;
+    padding: 20px;
+}
+
+/* TABLET */
+
+@media (max-width: 991px){
+
+    .navbar-nav{
+        padding-top: 15px;
+    }
+
+    .nav-link{
+        margin-left: 0;
+        text-align: center;
+    }
+
+    #home{
+        text-align: center;
+    }
+
+    .profile-img{
+        margin-bottom: 30px;
+    }
 }
 
 /* MOBILE */
 
-@media(max-width:768px){
+@media (max-width: 768px){
 
-    #home{
-        text-align:center;
-        padding-top:120px;
-    }
-
-    .profile-img{
-        width:220px;
-        height:220px;
-        margin-bottom:30px;
-    }
-
-    #home h1{
-        font-size:2.4rem;
+    section{
+        padding: 70px 0;
     }
 
     section h2{
-        font-size:1.8rem;
+        font-size: 1.8rem;
+    }
+
+    #home{
+        padding-top: 120px;
+    }
+
+    #home h1{
+        font-size: 2rem;
+    }
+
+    #home p{
+        font-size: 1rem;
+    }
+
+    .profile-img{
+        width: 180px;
+        height: 180px;
+    }
+
+    #home .btn{
+        display: block;
+        width: 100%;
+        margin: 10px 0 !important;
+    }
+
+    .contact-card{
+        padding: 20px;
+    }
+
+    .card{
+        margin-bottom: 15px;
+    }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 480px){
+
+    #home h1{
+        font-size: 1.7rem;
+    }
+
+    #home p{
+        font-size: 0.9rem;
+    }
+
+    .profile-img{
+        width: 150px;
+        height: 150px;
+    }
+
+    .contact-card p{
+        font-size: 0.9rem;
+        word-break: break-word;
     }
 }
